@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>ZeroLoot</title>
+<link rel="icon" href="icons/32.png">
+<link rel="stylesheet" href="popup.css">
+<link rel="stylesheet" href="welcome.css">
+</head>
+<body>
+<main>
+  <div class="top">
+    <img src="icons/mark.svg" alt="" width="56" height="56">
+    <select id="language" data-label="language"></select>
+  </div>
+  <h1 data-text="welcomeTitle"></h1>
+  <p class="lead" data-text="welcomeText"></p>
+  <ul>
+    <li data-text="welcomeAccounts"></li>
+    <li data-text="welcomeTab"></li>
+    <li data-text="welcomePrivacy"></li>
+    <li data-text="welcomeRisk"></li>
+  </ul>
+  <button id="accept" class="primary" data-text="welcomeAccept"></button>
+  <p id="done" role="status" class="good" data-text="welcomeDone" hidden></p>
+</main>
+<script type="module" src="welcome.js"></script>
+</body>
+</html>

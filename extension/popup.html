@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>ZeroLoot</title>
+<link rel="stylesheet" href="popup.css">
+</head>
+<body>
+<main id="home">
+  <header>
+    <div>
+      <h1>ZeroLoot</h1>
+      <p id="last" role="status"></p>
+    </div>
+    <button id="check" class="primary">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2.3 6.7M20 4v7h-7"/></svg>
+      <span></span>
+    </button>
+    <button id="open-settings" class="icon" data-label="settings">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h9M19 7h1M4 17h1M11 17h9"/><circle cx="16" cy="7" r="3"/><circle cx="8" cy="17" r="3"/></svg>
+    </button>
+  </header>
+  <div id="setup" hidden>
+    <p data-text="setupText"></p>
+    <button id="open-welcome" class="primary" data-text="setupOpen"></button>
+  </div>
+  <div id="messages"></div>
+  <ul id="games"></ul>
+  <div id="empty" hidden>
+    <strong data-text="emptyTitle"></strong>
+    <p data-text="emptyText"></p>
+  </div>
+</main>
+
+<main id="settings" hidden>
+  <header>
+    <button id="close-settings" class="icon" data-label="back">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+    </button>
+    <h1 data-text="settings"></h1>
+  </header>
+  <label><span data-text="language"></span><select id="language"></select></label>
+  <label>
+    <span><span data-text="auto"></span><small data-text="autoHint"></small></span>
+    <input type="checkbox" role="switch" data-setting="auto">
+  </label>
+  <label>
+    <span><span data-text="notifications"></span><small data-text="notificationsHint"></small></span>
+    <input type="checkbox" role="switch" data-setting="notifications">
+  </label>
+  <h2 data-text="stores"></h2>
+  <label>Steam <input type="checkbox" role="switch" data-setting="steam"></label>
+  <label>Epic Games <input type="checkbox" role="switch" data-setting="epic"></label>
+  <label>GOG <input type="checkbox" role="switch" data-setting="gog"></label>
+</main>
+<script type="module" src="popup.js"></script>
+</body>
+</html>
